@@ -3,5 +3,7 @@ This video shows generally how we will be using GitHub to stay organized and col
 * https://www.youtube.com/watch?v=G6uBeP73VWE
 
 ## How to create a PR
-This video demonstrates how to create a PR
+This video demonstrates how to create a PR:
 * https://youtu.be/OdjgdMT8s8s
+
+
