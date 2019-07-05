@@ -1,1 +1,1 @@
-go to [home](Home)
+this page moved to [home](Home).
