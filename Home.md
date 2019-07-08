@@ -12,7 +12,7 @@ This video shows generally how we will be using GitHub to stay organized and col
 ### Video Tutorial
 * https://youtu.be/OdjgdMT8s8s
 
-## How to set up your local Repository to contribute
+## How to set up your local repository to contribute
 <img width="400" alt="Set up local Repo" src="https://user-images.githubusercontent.com/1900802/60818680-1d340880-a16c-11e9-9587-094ed8910d63.png">
 
 1. Fork the upstream repo
