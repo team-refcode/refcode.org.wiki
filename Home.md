@@ -36,6 +36,6 @@ This video shows generally how we will be using GitHub to stay organized and col
 ### Deployment
 Code merged into `master` is not automatically deployed to refcode.org. Instead, it is deployed to a staging area that is visible at https://master--refcode.netlify.com/.
 
-In order for code to be visible on refcode.org, it must be merged into the `prod` beanch. After any merge to `prod` everything on that branch will be deployed to refcode.org and will "go live" within minutes.
+In order for code to be visible on refcode.org, it must be merged into the `prod` branch. After any merge to `prod` everything on that branch will be deployed to refcode.org and will "go live" within minutes.
 
 Netlify is the web server that hosts refcode.org and manages the deployment. 
