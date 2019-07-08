@@ -1,16 +1,20 @@
 ## General overview video
+<img width="400" src="https://user-images.githubusercontent.com/1900802/60819046-d266c080-a16c-11e9-8b08-ae13af114e99.png">
+
 This video shows generally how we will be using GitHub to stay organized and collaborate. 
 
 ### Video Tutorial
 * https://www.youtube.com/watch?v=G6uBeP73VWE
 
 ## How to create a PR
-This video demonstrates how to create a PR:
+<img width="400" src="https://user-images.githubusercontent.com/1900802/60819081-eca09e80-a16c-11e9-857e-11d56e99782d.png">
 
 ### Video Tutorial
 * https://youtu.be/OdjgdMT8s8s
 
 ## How to set up your local Repository to contribute
+<img width="400" alt="Set up local Repo" src="https://user-images.githubusercontent.com/1900802/60818680-1d340880-a16c-11e9-9587-094ed8910d63.png">
+
 1. Fork the upstream repo
 2. Clone your fork to your computer
 3. Merge from Upstream
@@ -19,6 +23,8 @@ This video demonstrates how to create a PR:
 * https://youtu.be/7o9BeepHSws
 
 ## How to merge from upstream
+<img width="400" src="https://user-images.githubusercontent.com/1900802/60819008-c0851d80-a16c-11e9-87d1-d91c568033d9.png">
+
 1. Click the branch menu
 2. Click the button "Choose a branch to merge into **master**"
 3. Select Upstream
