@@ -39,3 +39,6 @@ Code merged into `master` is not automatically deployed to refcode.org. Instead,
 In order for code to be visible on refcode.org, it must be merged into the `prod` branch. After any merge to `prod` everything on that branch will be deployed to refcode.org and will "go live" within minutes.
 
 Netlify is the web server that hosts refcode.org and manages the deployment. 
+
+## Running PHP locally
+See ``[Running PHP Locally](https://github.com/team-refcode/refcode.org/wiki/Running_PHP_Locally)``
