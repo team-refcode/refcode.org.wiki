@@ -35,9 +35,10 @@ This video shows generally how we will be using GitHub to stay organized and col
 
 ### Branches that track Upstream
 <img width="200" src="https://user-images.githubusercontent.com/1900802/61741376-bbc08c00-ad5e-11e9-9537-35d7a0152966.png">
+
 It's possible to have branches that don't track your fork, but track upstream instead. In fact, you will need to use branches that track upstream in order to contribute to the old codebase, which is on upstream `refcode1.0`. This video explains it:
 
-https://youtu.be/w5r1djgvaC8
+* https://youtu.be/w5r1djgvaC8
 
 ### Deployment
 Code merged into `master` is not automatically deployed to refcode.org. Instead, it is deployed to a staging area that is visible at https://master--refcode.netlify.com/.
