@@ -51,6 +51,3 @@ In order for code to be visible on refcode.org, it must be merged into the `prod
 Netlify is the web server that hosts refcode.org and manages the deployment. 
 ## Pattern Library
 The pattern library can be viewed at https://master--refcode.netlify.com/patternlibrary.html.
-
-## Editing and viewing the pattern library locally
-See [Running a local web server](https://github.com/team-refcode/refcode.org/wiki/Running-a-local-web-server)
